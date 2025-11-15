@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "607875363370",
+    "project_id": "lawlink-app",
+    "storage_bucket": "lawlink-app.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:607875363370:android:a3637825cab1817df94953",
+        "android_client_info": {
+          "package_name": "com.example.lawlink_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAej5YA8r_sGUesk-80_jFaMawdUSQ_Haw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
